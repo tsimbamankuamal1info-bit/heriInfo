@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="navbar navbar-expand-md fixed-top bg-secondary navbar-dark">
+    <div class="container-fluid col-10">
+        <a href="#" class="navbar-brand"><img src="GSIR.jpg" id="logo" alt="" srcset=""></a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+    
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav nav-pills">
+                <li class="dropdown nav-item active p-1 dropend">
+                <span class="nav-link active dropdown-toggle" data-bs-toggle="dropdown">ACCUEIL</span>
+                    <ul class="dropdown-menu">
+                        <li class="dropdown-item">voir</li>
+                        <li class="dropdown-item">aide</li>
+                        <li class="dropdown-item">heri</li>
+                    </ul>
+                </li>
+                <li class="nav-item p-1"><a href="#" class="nav-link">APPROPOS</a></li>
+                <li class="nav-item p-1"><a href="#" class="nav-link">CONTACT</a></li>
+             <li class="nav-item p-1"><a href="#" class="nav-link">AIDE</a></li>
+            </ul>
+            
+        </div>
+    </div>
+</div>
+<div class="container-fluid bg-warning">
+    <div class="row">
+        <div class="col-6">
+            <div class="d-flex justify-content-center align-items-center" style="height: 100vh;">
+            <form action="" method="POST" class="rounded bg-white p-4 border border-1 border-primary col-9">
+                <div class="h5 text-center">Authentifiez-vous</div>
+                <div class="form-group my-3">
+                    <label for="nom" class="form-label">Nom</label>
+                    <input type="text" class="form-control border-warning shadow-none" id="nom" required>
+                </div>
+                <div class="form-group my-3">
+                    <label for="Post-Nom" class="form-label">Post-Nom</label>
+
+                    <input type="text" class="form-control border-warning shadow-none" id="Post-Nom" required>
+                </div>
+                <div class="input-group my-3">
+                    <label for="passeword" class="form-label">Mot de passe</label>
+                    <span class="input-group-text">#</span>
+                    <input type="password" class="form-control border-warning shadow-none" id="passeword" required>
+                </div>
+                <div class="input-group d-flex justify-content-center align-items-center">
+                    <button type="submit" class="bg-warning text-lih fw-bold rounded-1 fw-bold"><a href="formulaire2.html">Se connecter</a></button>
+                </div>
+            </form>
+        <!-- les listes ordonnées et non ordonnées -->
+            
+    
+            </div>
+        </div>
+        <div class="col-6 d-flex justify-content-center align-items-center" style="margin-top: 100px;">
+            <form action="" class="border border-light border-2 p-4 col-9">
+                <div class="h5 text-center">INSCRIPTION</div>
+                <div class="form-group">
+                    <label for="nom" class="form-label">Nom</label>
+                    <input type="text" class="form-control shadow-none border-info" id="nom" placeholder="Tsimba">
+                </div>
+                <div class="form-group">
+                    <label for="post-nom" class="form-label">Post-Nom</label>
+                    <input type="text" class="form-control shadow-none border-info" id="post-nom" placeholder="Mankuama">
+                </div>
+                <div class="form-group">
+                    <label for="prenom" class="form-label">Prenom</label>
+                    <input type="text" class="form-control shadow-none border-info" id="prenom" placeholder="Heri">
+                </div>
+                <div class="form-group">
+                    <label for="date" class="form-date">Date</label>
+                    <input type="date" class="form-control shadow-none border-info" id="date" placeholder="10/10/1998">
+                </div>
+                <div class="form-group">
+                    <label for="email" class="form-label">Address Email</label>
+                    <input type="email" class="form-control shadow-none border-info" id="email" placeholder="heritsimba@gmail.com">
+                </div>
+                <div class="form-check">
+                    <p>sexe</p>
+                    <label for="homme" class="form-check-label">Fomme</label>
+                    <input type="radio" class="form-check-input shadow-none" name="sexe" id="homme">
+                </div>
+                <div class="form-check">
+                    <label for="femme" class="form-check-label">Femme</label>
+                    <input type="radio" class="form-check-input shadow-none" name="sexe" id="femme">    
+                </div>
+                <div class="form-check">
+                    <p>Promotion</p>
+                    <label for="checkbox" class="form-chek-label">Informatique</label>
+                    <input type="checkbox" class="form-check-input" id="checkbox">
+                </div>
+                <div class="form-check">
+                    <label for="check" class="form-check-label">Electricité</label>
+                    <input type="checkbox" class="form-check-input" id="check">
+                </div>
+                <div class="form-check">
+                    <label for="box" class="form-check-label">Mécanique</label>
+                    <input type="checkbox" class="form-check-input" id="box">
+                </div>
+                <div class="group-select">
+                    <div class="h5">PROMOTION</div>
+                   <select name="" id="choix" class="form-select shadow-none">
+                       <option value="">L1</option>
+                       <option value="">l2</option>
+                       <option value="">l3</option>
+                       <option value="">prepo</option>
+                   </select>
+                </div>
+                <div class="form-group my-3">
+                    <button class="btn btn-info">S'inscrire</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+<script src="bootstrap/js/bootstrap.bundle.js"></script>
+</body>
+</html>
